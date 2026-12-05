@@ -94,4 +94,5 @@ Op https://woz-api.nl/woz-api-vergelijking staan Wozapi, Altum, Matrixian en het
 
 ## Contact
 - Hoofdsite en account: https://woz-api.nl
+- API-referentie per endpoint, uit de OpenAPI-spec: https://woz-api.nl/docs/referentie (als Markdown: https://woz-api.nl/docs/referentie.md)
 - Live demo en Swagger: https://woz-api.nl/swagger

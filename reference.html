@@ -47,8 +47,8 @@
 <h1>Referentie</h1>
 <p class="lead">Basis-URL <code>https://woz-api.nl</code>. Alles is GET, alles geeft JSON.
 De gezaghebbende machineleesbare definitie is de
-<a href="https://woz-api.nl/swagger">OpenAPI-specificatie</a>; deze pagina is de leesbare versie
-daarvan.</p>
+<a href="https://woz-api.nl/openapi.json">OpenAPI-specificatie</a>. Per endpoint, met elk veld en elke
+statuscode uit die specificatie: de <a href="https://woz-api.nl/docs/referentie">API-referentie op woz-api.nl</a>.</p>
 
 <h2>Authenticatie</h2>
 <p>Elke call vraagt een sleutel in een header. Beide vormen werken:
@@ -240,6 +240,7 @@ geen verblijfsobject, zoals bij een ligplaats, dan zijn deze velden <code>null</
     <tr><td><code>regelingen[].nogNaTeGaan</code></td><td>array</td><td>Wat per adres niet te weten is, zoals eigenaar en bewoner of een inkomen</td></tr>
     <tr><td><code>regelingen[].bedragen</code></td><td>array</td><td>Het bedrag per doelgroep: <code>doelgroep</code>, <code>maxEuro</code>, <code>percentage</code> en <code>voorwaarde</code> (bijvoorbeeld een inkomensgrens)</td></tr>
     <tr><td><code>regelingen[].gebied</code></td><td>array</td><td>Alleen bij een wijkregeling: de postcodes waar hij geldt</td></tr>
+    <tr><td><code>nogNaTeLezen</code></td><td>array</td><td>Alleen als de gemeente een regeling heeft die sinds kort in het register staat en die we nog nalezen: per regeling <code>titel</code>, <code>url</code> en <code>inWerking</code>. Ze telt nog niet mee in <code>regelingen</code>, en de <code>toelichting</code> begint dan met "Let op". Zolang dit veld er is, is de toets van deze gemeente niet volledig</td></tr>
     <tr><td><code>regelingen[].gewijzigd</code></td><td>string</td><td>jjjj-mm-dd: de laatste wijziging in grens, bedrag of status, als die is vastgelegd; alle wijzigingen ook als RSS op <code>https://woz-api.nl/woz-grens-isolatiesubsidie/wijzigingen.xml</code></td></tr>
     <tr><td><code>regelingen[].soort</code></td><td>string</td><td><code>open</code>, <code>uitnodiging</code>, <code>budget_op</code>, <code>gesloten</code>, <code>vve</code> of <code>hoger_bedrag</code></td></tr>
   </tbody>
