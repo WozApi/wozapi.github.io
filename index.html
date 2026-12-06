@@ -103,6 +103,26 @@ apart moet ophalen en zelf koppelen.</p>
   naar nieuw.
 </div>
 
+<h2>Een hele lijst adressen</h2>
+<p>Er is geen open dataset met WOZ-waarden per adres: je vraagt per adres op, voor de adressen die je
+zelf aanlevert. Voor een lijst zijn er drie wegen.</p>
+<ul>
+  <li><strong>In een script:</strong> loop over je adressen en roep per adres <code>/Api/Adres</code>
+    aan. Met de <a href="/clients.html">clients</a> voor Python, Node.js en .NET is dat een paar
+    regels. Hetzelfde adres binnen 7 dagen opnieuw kost geen extra credit.</li>
+  <li><strong>In één verzoek:</strong> <code>POST /Api/Lijst</code> met al je adressen. Je krijgt eerst
+    een proef van 5 adressen en de prijs voor de hele lijst, en na betaling de rijen als JSON en
+    het Excel-bestand. Zie <a href="/reference.html#lijsten">een hele lijst</a> in de referentie.</li>
+  <li><strong>Zonder code:</strong> upload je bestand in de
+    <a href="https://woz-api.nl/woz-waarden-in-excel">Excel-wizard</a>.</li>
+</ul>
+
+<h2>Is dit de officiële WOZ API?</h2>
+<p>Nee. De officiële WOZ-koppelingen van de overheid zijn de Landelijke Voorziening WOZ, voor de
+afnemers die de wet aanwijst, en de WOZ API Bevragen van het Kadaster, die uitsluitend voor gemeenten
+is. Het WOZ-waardeloket heeft geen API. Deze WOZ API is van Wozapi: geen overheidsdienst, wel voor
+iedereen, zonder aansluittraject en zonder abonnement.</p>
+
 <h2>Wie deze API wel en niet nodig heeft</h2>
 <p>Het is eerlijker om dat vooraf te zeggen dan achteraf.</p>
 <ul>
